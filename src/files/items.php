@@ -880,7 +880,9 @@ return [
             'pay',
             'role:ticket.user',
             'role:domain.user',
-            'domain.pay',
+            'domain.register',
+            'domain.transfer',
+            'domain.renew',
             'domain.push',
             'domain.delete-agp',
             'role:dns.user',
@@ -968,7 +970,9 @@ return [
             'role:support',
             'role:document.manager',
             'role:domain.manager',
-            'domain.pay',
+            'domain.register',
+            'domain.transfer',
+            'domain.renew',
             'domain.push',
             'domain.delete-agp',
             'role:server.manager',
@@ -2883,19 +2887,35 @@ return [
     ],
     'pay' => [
         'type' => 2,
-        'description' => 'OBSOLETE. Replaced with specific pay permissions like server.pay and domain.pay',
+        'description' => 'OBSOLETE. Replaced with specific pay permissions like server.pay and domain.register',
     ],
     'deny:pay' => [
         'type' => 2,
         'description' => 'Prohibits paying',
     ],
-    'domain.pay' => [
+    'domain.register' => [
         'type' => 2,
-        'description' => 'Pay domains',
+        'description' => 'Register domains',
     ],
-    'deny:domain.pay' => [
+    'deny:domain.register' => [
         'type' => 2,
-        'description' => 'Prohibits paying of the domain',
+        'description' => 'Prohibits registering of the domain',
+    ],
+    'domain.transfer' => [
+        'type' => 2,
+        'description' => 'Transfer domains in',
+    ],
+    'deny:domain.transfer' => [
+        'type' => 2,
+        'description' => 'Prohibits transferring of the domain',
+    ],
+    'domain.renew' => [
+        'type' => 2,
+        'description' => 'Renew and restore domains',
+    ],
+    'deny:domain.renew' => [
+        'type' => 2,
+        'description' => 'Prohibits renewing and restoring of the domain',
     ],
     'domain.push' => [
         'type' => 2,

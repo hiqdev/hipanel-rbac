@@ -750,8 +750,14 @@ return [
     'deny:domain.freeze' => [
         'description' => 'Prohibits freezing of the domain',
     ],
-    'deny:domain.pay' => [
-        'description' => 'Prohibits paying of the domain',
+    'deny:domain.register' => [
+        'description' => 'Prohibits registering of the domain',
+    ],
+    'deny:domain.transfer' => [
+        'description' => 'Prohibits transferring of the domain',
+    ],
+    'deny:domain.renew' => [
+        'description' => 'Prohibits renewing and restoring of the domain',
     ],
     'deny:domain.push' => [
         'description' => 'Prohibits pushing of the domain',
@@ -1229,8 +1235,14 @@ return [
     'domain.freeze' => [
         'description' => 'Freeze domains',
     ],
-    'domain.pay' => [
-        'description' => 'Pay domains',
+    'domain.register' => [
+        'description' => 'Register domains',
+    ],
+    'domain.transfer' => [
+        'description' => 'Transfer domains in',
+    ],
+    'domain.renew' => [
+        'description' => 'Renew and restore domains',
     ],
     'domain.push' => [
         'description' => 'Push domains',
@@ -1822,7 +1834,7 @@ return [
         'description' => 'Prohibits paying',
     ],
     'pay' => [
-        'description' => 'OBSOLETE. Replaced with specific pay permissions like server.pay and domain.pay',
+        'description' => 'OBSOLETE. Replaced with specific pay permissions like server.pay and domain.register',
     ],
     'audit.read' => [
         'description' => 'Read changes history of core objects, you have direct access to',
