@@ -227,7 +227,7 @@ return [
         'document.read', 'document.create', 'document.acceptance',
     ],
     'role:document.manager' => [
-        'role:document.user', 'document.update', 'document.delete',
+        'role:document.user', 'role:requisites.user', 'document.update', 'document.delete',
         'document.generate', 'document.acceptance', 'document.invoice',
         'document.see-history',
     ],

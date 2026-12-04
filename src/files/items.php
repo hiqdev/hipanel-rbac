@@ -586,6 +586,7 @@ return [
         'description' => 'The role is generally assigned to staff who are in charge of customer\'s documents management',
         'children' => [
             'role:document.user',
+            'role:requisites.user',
             'document.update',
             'document.delete',
             'document.generate',
