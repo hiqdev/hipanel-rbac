@@ -358,16 +358,14 @@ return [
         'description' => 'Update backups',
     ],
     'bill.charges.read' => [
-        'description' => 'Read charges (detailed bill info)',
-        'internal' => true,
+        'description' => 'Read charges (detailed bill info); may be assigned to specific clients on purpose',
     ],
     'bill.charges.change_invoiced' => [
         'description' => 'Generate on-demand invoices for selected charges',
         'internal' => true,
     ],
     'bill.see-server-charges' => [
-        'description' => 'Read server charges (detailed server bill info)',
-        'internal' => true,
+        'description' => 'Read server charges (detailed server bill info); may be assigned to specific clients on purpose',
     ],
     'bill.create' => [
         'description' => 'Create bills',
@@ -383,6 +381,7 @@ return [
     ],
     'bill.import' => [
         'description' => 'Import bills',
+        'internal' => true,
     ],
     'bill.create-exchange' => [
         'description' => 'Exchange currencies',

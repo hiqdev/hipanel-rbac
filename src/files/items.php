@@ -1701,8 +1701,7 @@ return [
     ],
     'bill.charges.read' => [
         'type' => 2,
-        'description' => 'Read charges (detailed bill info)',
-        'internal' => true,
+        'description' => 'Read charges (detailed bill info); may be assigned to specific clients on purpose',
     ],
     'deny:bill.charges.read' => [
         'type' => 2,
@@ -1719,8 +1718,7 @@ return [
     ],
     'bill.see-server-charges' => [
         'type' => 2,
-        'description' => 'Read server charges (detailed server bill info)',
-        'internal' => true,
+        'description' => 'Read server charges (detailed server bill info); may be assigned to specific clients on purpose',
     ],
     'deny:bill.see-server-charges' => [
         'type' => 2,
@@ -2359,6 +2357,7 @@ return [
     'bill.import' => [
         'type' => 2,
         'description' => 'Import bills',
+        'internal' => true,
     ],
     'deny:bill.import' => [
         'type' => 2,
