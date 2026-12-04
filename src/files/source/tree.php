@@ -375,7 +375,7 @@ return [
     'role:client' => [
         'role:unauthorized', 'have-goods', 'pay',
         'role:ticket.user',
-        'role:domain.user', 'domain.pay', 'domain.push', 'domain.delete-agp',
+        'role:domain.user', 'domain.register', 'domain.transfer', 'domain.renew', 'domain.push', 'domain.delete-agp',
         'role:dns.user',
         'role:certificate.user', 'certificate.pay', 'certificate.push',
         'role:contact.user', 'role:document.user', 'document.invoice',
@@ -429,7 +429,7 @@ return [
         'manage', 'access-reseller',
         'role:support',
         'role:document.manager',
-        'role:domain.manager', 'domain.pay', 'domain.push', 'domain.delete-agp',
+        'role:domain.manager', 'domain.register', 'domain.transfer', 'domain.renew', 'domain.push', 'domain.delete-agp',
         'role:server.manager', 'role:consumption.manager',
         'role:dns.manager',
         'role:certificate.manager', 'certificate.pay', 'certificate.push',
