@@ -18,7 +18,6 @@ return [
         'client.read-financial-info', 'client.read-referral',
         'client.read-deleted',
         'purse.update', 'purse.read',
-        'purse.set-credit',
     ],
     'role:employee.manager' => [
         'client.list', 'employee.read', 'employee.create', 'employee.update', 'employee.delete', 'document.acceptance',
@@ -418,6 +417,7 @@ return [
         'role:bill.staff-manager',
         'role:installment-plan.manager',
         'role:manager',
+        'purse.set-credit',
         'see-no-mans',
     ],
     'role:accounter' => [
@@ -475,6 +475,7 @@ return [
         'role:bill.master',
         'role:stock.manager',
         'role:costprice.manager',
+        'purse.set-credit',
         'resell', 'own',
     ],
     'role:superpowers' => [

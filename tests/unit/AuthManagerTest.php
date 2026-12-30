@@ -57,6 +57,7 @@ class AuthManagerTest extends \PHPUnit\Framework\TestCase
             'ref.view.not-used',
             'part.read-all-hierarchy',
             'client.set-description',
+            'purse.set-credit',
             'move.read-all',
             'move.get-directions',
             'move.create',
