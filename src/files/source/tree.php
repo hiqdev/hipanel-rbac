@@ -28,7 +28,7 @@ return [
         'client.impersonate',
     ],
     'role:client.master' => [
-        'client.set-roles',
+        'client.set-roles', 'client.set-type',
     ],
     'role:contact.user' => [
         'contact.read', 'contact.create', 'contact.update', 'contact.delete',
