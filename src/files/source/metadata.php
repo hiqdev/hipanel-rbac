@@ -441,6 +441,9 @@ return [
     'client.set-roles' => [
         'description' => 'Set roles to clients',
     ],
+    'client.set-type' => [
+        'description' => 'Set type to client',
+    ],
     'client.unblock' => [
         'description' => 'Unblock clients',
     ],
@@ -634,6 +637,9 @@ return [
     ],
     'deny:client.set-roles' => [
         'description' => 'Prohibits set-roles operation on the client',
+    ],
+    'deny:client.set-type' => [
+        'description' => 'Prohibits set-type operation on the client',
     ],
     'deny:client.unblock' => [
         'description' => 'Prohibits unblocking of the client',

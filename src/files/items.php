@@ -75,6 +75,7 @@ return [
         'description' => 'The role is generally assigned to staff who have exceptionally high permissions on clients management',
         'children' => [
             'client.set-roles',
+            'client.set-type',
         ],
     ],
     'role:contact.user' => [
@@ -1487,6 +1488,14 @@ return [
     'deny:client.set-roles' => [
         'type' => 2,
         'description' => 'Prohibits set-roles operation on the client',
+    ],
+    'client.set-type' => [
+        'type' => 2,
+        'description' => 'Set type to client',
+    ],
+    'deny:client.set-type' => [
+        'type' => 2,
+        'description' => 'Prohibits set-type operation on the client',
     ],
     'contact.read' => [
         'type' => 2,
