@@ -286,7 +286,7 @@ trait CheckAccessTrait
             'ip.read', 'service.read', 'client.notify',
             'blacklist.read', 'blacklist.create', 'blacklist.update', 'blacklist.delete',
 
-            'purse.set-credit','server.read-wizzard','server.read-legend', 'server.read-financial-info',
+            'server.read-wizzard','server.read-legend', 'server.read-financial-info',
             'server.read-billing','plan.set-note',
             'client.read-financial-info', 'client.read-referral', 'client.read-deleted', 'client.read-ip',
             'ticket.read-templates', 'ticket.read-statistics', 'ticket.set-private', 'ticket.set-recipient', 'ticket.set-time',
@@ -332,7 +332,7 @@ trait CheckAccessTrait
             'ip.read', 'service.read', 'client.notify',
             'blacklist.read', 'blacklist.create', 'blacklist.update', 'blacklist.delete',
 
-            'purse.set-credit','server.read-wizzard','server.read-legend','server.read-financial-info',
+            'server.read-wizzard','server.read-legend','server.read-financial-info',
             'server.read-billing','plan.set-note',
             'client.read-financial-info', 'client.read-referral', 'client.read-deleted', 'client.read-ip',
             'ticket.read-templates', 'ticket.read-statistics', 'ticket.set-private', 'ticket.set-recipient', 'ticket.set-time',
@@ -378,7 +378,7 @@ trait CheckAccessTrait
             'ip.read', 'service.read', 'client.notify',
             'integration.read', 'integration.create', 'integration.update', 'integration.delete',
             'blacklist.read', 'blacklist.create', 'blacklist.update', 'blacklist.delete',
-            'purse.set-credit','server.read-wizzard','server.read-legend','server.read-financial-info',
+            'server.read-wizzard','server.read-legend','server.read-financial-info',
             'server.read-billing', 'plan.set-note',
             'client.read-financial-info', 'client.read-referral', 'client.read-deleted', 'client.read-ip',
             'ticket.read-templates', 'ticket.read-statistics', 'ticket.set-private', 'ticket.set-recipient', 'ticket.set-time',
@@ -453,7 +453,7 @@ trait CheckAccessTrait
             'service.read', 'service.create', 'service.update', 'service.delete',
             'blacklist.read', 'blacklist.create', 'blacklist.update', 'blacklist.delete',
 
-            'purse.set-credit','server.read-wizzard','server.read-legend','server.read-system-info', 'server.read-financial-info',
+            'server.read-wizzard','server.read-legend','server.read-system-info', 'server.read-financial-info',
             'server.read-billing','server.assign-hub','plan.set-note',
             'client.read-financial-info', 'client.read-referral', 'client.read-deleted', 'client.read-ip',
             'part.read-administrative', 'ticket.read-templates', 'ticket.read-statistics', 'ticket.set-private', 'ticket.set-recipient', 'ticket.set-time',

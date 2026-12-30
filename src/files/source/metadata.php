@@ -1479,6 +1479,7 @@ return [
     ],
     'purse.set-credit' => [
         'description' => 'Set purse credit',
+        'internal' => true,
     ],
     'ref.view.not-used' => [
         'description' => 'Read not used refs',

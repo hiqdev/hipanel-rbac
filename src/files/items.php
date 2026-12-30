@@ -46,7 +46,6 @@ return [
             'client.read-deleted',
             'purse.update',
             'purse.read',
-            'purse.set-credit',
         ],
     ],
     'role:employee.manager' => [
@@ -950,6 +949,7 @@ return [
             'role:bill.staff-manager',
             'role:installment-plan.manager',
             'role:manager',
+            'purse.set-credit',
             'see-no-mans',
         ],
     ],
@@ -1042,6 +1042,7 @@ return [
             'role:bill.master',
             'role:stock.manager',
             'role:costprice.manager',
+            'purse.set-credit',
             'resell',
             'own',
         ],
@@ -1419,14 +1420,6 @@ return [
     'deny:purse.read' => [
         'type' => 2,
         'description' => 'Prohibits reading of the purse',
-    ],
-    'purse.set-credit' => [
-        'type' => 2,
-        'description' => 'Set purse credit',
-    ],
-    'deny:purse.set-credit' => [
-        'type' => 2,
-        'description' => 'Prohibits set credit to purse',
     ],
     'employee.read' => [
         'type' => 2,
@@ -2993,6 +2986,15 @@ return [
     'deny:see-no-mans' => [
         'type' => 2,
         'description' => 'Prohibits see-no-mans operation',
+    ],
+    'purse.set-credit' => [
+        'type' => 2,
+        'description' => 'Set purse credit',
+        'internal' => true,
+    ],
+    'deny:purse.set-credit' => [
+        'type' => 2,
+        'description' => 'Prohibits set credit to purse',
     ],
     'manage' => [
         'type' => 2,
